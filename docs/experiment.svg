@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 230" role="img" aria-labelledby="title desc">
+  <title id="title">Bolt Thrower LoRA experiment</title>
+  <desc id="desc">Train a rank-8 LoRA on 54 songs and test it on 10 held-out tracks.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0v28" fill="none" stroke="#a5b9b5" stroke-opacity=".10"/>
+    </pattern>
+    <linearGradient id="background" x1="0" x2="1">
+      <stop stop-color="#161c1c"/>
+      <stop offset="1" stop-color="#263534"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="230" rx="16" fill="url(#background)"/>
+  <rect x="1" y="1" width="918" height="228" rx="15" fill="url(#grid)" stroke="#53615e"/>
+  <path d="M0 16C0 7 7 0 16 0h12v230H16c-9 0-16-7-16-16z" fill="#bb6744"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="56" y="89" fill="#f6eee0" font-size="54" font-weight="750">Bolt Thrower LoRA</text>
+    <text x="58" y="126" fill="#b9ccc7" font-size="23">Qwen3.5-0.8B · Lyric continuation</text>
+    <path d="M58 157h796" stroke="#637673"/>
+    <g fill="#f6eee0" font-size="24" font-weight="650">
+      <text x="58" y="197">54 training songs</text>
+      <text x="346" y="197">Rank-8 LoRA</text>
+      <text x="624" y="197">10 held-out tracks</text>
+    </g>
+    <path d="M276 188h39m-8-7 8 7-8 7m213-7h69m-8-7 8 7-8 7" fill="none" stroke="#efaa7e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="none" stroke="#efaa7e" stroke-width="3" stroke-linecap="round" opacity=".85">
+    <path d="M719 80v28m12-37v46m12-58v70m12-52v34m12-73v112m12-90v68m12-53v38m12-67v96m12-70v44m12-31v18m12-25v32m12-23v14"/>
+  </g>
+</svg>
