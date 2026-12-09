@@ -28,3 +28,14 @@ Training uses rank 8, alpha 16, a learning rate of `1e-4`, BF16, and batches of 
 The default destination is `runs/adapter/`. It contains the adapter weights and `metrics.json`, which reports held-out loss with the adapter disabled and enabled. Pass a fresh `--output` path to train again and give that path to `compare --adapter`.
 
 The comparison uses the same seed and decoding settings for both models and reports the longest consecutive word match against the supplied corpus for each continuation. Lower held-out loss measures better prediction on that album. Use the continuations and their overlap scores to judge how much memorization shows up in generation.
+
+## First run
+
+A single epoch took 55 seconds on the RTX 3060. The run used 54 training songs and held out 10 tracks from *Those Once Loyal*, including the bonus track. The catalog subset came from [LyricsWeb](https://lyricsweb.com/artist/bolt-thrower) and [LRCLIB](https://lrclib.net/docs).
+
+| Model | Held-out loss |
+| --- | ---: |
+| Qwen3.5-0.8B-Base | 4.062 |
+| Qwen3.5-0.8B-Base with LoRA | 3.844 |
+
+The 5.4% loss reduction measures next-token prediction on one held-out album.
